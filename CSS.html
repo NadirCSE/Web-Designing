@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Properties Demonstration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    /* ===== Border Properties ===== */
+    .border-demo {
+      border: 4px double #4CAF50;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 20px;
+      background-color: #e8f5e9;
+    }
+
+    /* ===== List Properties ===== */
+    .list-demo {
+      list-style-type: square;
+      list-style-position: inside;
+      list-style-image: none;
+      padding: 10px;
+      background-color: #fff3e0;
+      border: 2px dashed #ff9800;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .list-demo li {
+      margin: 6px 0;
+    }
+
+    /* ===== Positioning Properties ===== */
+    .position-section {
+      position: relative;
+      border: 3px solid #2196F3;
+      height: 200px;
+      background-color: #e3f2fd;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      color: white;
+      text-align: center;
+      line-height: 100px;
+      font-weight: bold;
+      border-radius: 10px;
+    }
+
+    .static-box {
+      background-color: #9c27b0;
+      position: static;
+    }
+
+    .relative-box {
+      background-color: #f44336;
+      position: relative;
+      top: 20px;
+      left: 40px;
+    }
+
+    .absolute-box {
+      background-color: #009688;
+      position: absolute;
+      top: 50px;
+      right: 20px;
+    }
+
+    .fixed-box {
+      background-color: #3f51b5;
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      font-size: 12px;
+      padding: 5px;
+      width: auto;
+      height: auto;
+      line-height: normal;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Properties Demonstration</h1>
+
+  <!-- Border Properties -->
+  <div class="border-demo">
+    <h2>Border Properties</h2>
+    <p>This box demonstrates <strong>border</strong> styles like double line, color, and rounded corners.</p>
+  </div>
+
+  <!-- List Properties -->
+  <div>
+    <h2>List Properties</h2>
+    <ul class="list-demo">
+      <li>List Style Type: Square</li>
+      <li>List Style Position: Inside</li>
+      <li>Custom Borders and Background</li>
+    </ul>
+  </div>
+
+  <!-- Positioning Properties -->
+  <div>
+    <h2>Positioning Properties</h2>
+    <div class="position-section">
+      <div class="box static-box">Static</div>
+      <div class="box relative-box">Relative</div>
+      <div class="box absolute-box">Absolute</div>
+    </div>
+    <div class="box fixed-box">Fixed (Scroll stays)</div>
+  </div>
+
+</body>
+</html>
